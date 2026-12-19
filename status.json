@@ -6,6 +6,11 @@
       "url": "https://main.unilabstore.com",
       "history": [
         {
+          "time": "2026-12-19T23:08:58.631Z",
+          "status": "down",
+          "latency": 91
+        },
+        {
           "time": "2026-12-19T20:18:36.215Z",
           "status": "down",
           "latency": 135
@@ -1092,13 +1097,18 @@
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 135
+      "lastLatency": 91
     },
     {
       "id": "web-account",
       "name": "Account Server",
       "url": "https://account.unilabstore.com",
       "history": [
+        {
+          "time": "2026-12-19T23:08:58.631Z",
+          "status": "down",
+          "latency": 44
+        },
         {
           "time": "2026-12-19T20:18:36.215Z",
           "status": "down",
@@ -2186,13 +2196,18 @@
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 139
+      "lastLatency": 44
     },
     {
       "id": "api-main",
       "name": "API Server",
       "url": "https://api.unilabstore.com",
       "history": [
+        {
+          "time": "2026-12-19T23:08:58.631Z",
+          "status": "down",
+          "latency": 57
+        },
         {
           "time": "2026-12-19T20:18:36.215Z",
           "status": "down",
@@ -3280,13 +3295,18 @@
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 89
+      "lastLatency": 57
     },
     {
       "id": "api-vrcgf",
       "name": "Storage Server for VRCGF",
       "url": "https://raw.githubusercontent.com/KawaiiAstral/VRCGFStorage/refs/heads/main/data.json",
       "history": [
+        {
+          "time": "2026-12-19T23:08:58.631Z",
+          "status": "operational",
+          "latency": 96
+        },
         {
           "time": "2026-12-19T20:18:36.215Z",
           "status": "operational",
@@ -4374,13 +4394,18 @@
         }
       ],
       "currentStatus": "operational",
-      "lastLatency": 116
+      "lastLatency": 96
     },
     {
       "id": "api-proxy",
       "name": "Proxy Server",
       "url": "https://www.cloudflare.com/",
       "history": [
+        {
+          "time": "2026-12-19T23:08:58.631Z",
+          "status": "operational",
+          "latency": 69
+        },
         {
           "time": "2026-12-19T20:18:36.215Z",
           "status": "operational",
@@ -5468,8 +5493,8 @@
         }
       ],
       "currentStatus": "operational",
-      "lastLatency": 116
+      "lastLatency": 69
     }
   ],
-  "lastUpdated": "2026/12/20 5:18:36"
+  "lastUpdated": "2026/12/20 8:08:58"
 }
