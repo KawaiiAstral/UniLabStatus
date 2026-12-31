@@ -6,6 +6,11 @@
       "url": "https://main.unilabstore.com",
       "history": [
         {
+          "time": "2026-12-31T23:46:50.844Z",
+          "status": "down",
+          "latency": 197
+        },
+        {
           "time": "2026-12-31T18:22:04.345Z",
           "status": "down",
           "latency": 294
@@ -999,21 +1004,21 @@
           "time": "2026-11-01T23:52:23.580Z",
           "status": "down",
           "latency": 5042
-        },
-        {
-          "time": "2026-11-01T20:39:09.557Z",
-          "status": "down",
-          "latency": 523
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 294
+      "lastLatency": 197
     },
     {
       "id": "web-account",
       "name": "Account Server",
       "url": "https://account.unilabstore.com",
       "history": [
+        {
+          "time": "2026-12-31T23:46:50.844Z",
+          "status": "down",
+          "latency": 150
+        },
         {
           "time": "2026-12-31T18:22:04.345Z",
           "status": "down",
@@ -2008,21 +2013,21 @@
           "time": "2026-11-01T23:52:23.580Z",
           "status": "down",
           "latency": 5004
-        },
-        {
-          "time": "2026-11-01T20:39:09.557Z",
-          "status": "operational",
-          "latency": 520
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 260
+      "lastLatency": 150
     },
     {
       "id": "api-main",
       "name": "API Server",
       "url": "https://api.unilabstore.com",
       "history": [
+        {
+          "time": "2026-12-31T23:46:50.844Z",
+          "status": "down",
+          "latency": 181
+        },
         {
           "time": "2026-12-31T18:22:04.345Z",
           "status": "down",
@@ -3017,21 +3022,21 @@
           "time": "2026-11-01T23:52:23.580Z",
           "status": "down",
           "latency": 5008
-        },
-        {
-          "time": "2026-11-01T20:39:09.557Z",
-          "status": "operational",
-          "latency": 670
         }
       ],
       "currentStatus": "down",
-      "lastLatency": 258
+      "lastLatency": 181
     },
     {
       "id": "api-vrcgf",
       "name": "Storage Server for VRCGF",
       "url": "https://raw.githubusercontent.com/KawaiiAstral/VRCGFStorage/refs/heads/main/data.json",
       "history": [
+        {
+          "time": "2026-12-31T23:46:50.844Z",
+          "status": "operational",
+          "latency": 198
+        },
         {
           "time": "2026-12-31T18:22:04.345Z",
           "status": "operational",
@@ -4026,21 +4031,21 @@
           "time": "2026-11-01T23:52:23.580Z",
           "status": "operational",
           "latency": 171
-        },
-        {
-          "time": "2026-11-01T20:39:09.557Z",
-          "status": "operational",
-          "latency": 203
         }
       ],
       "currentStatus": "operational",
-      "lastLatency": 183
+      "lastLatency": 198
     },
     {
       "id": "api-proxy",
       "name": "Proxy Server",
       "url": "https://www.cloudflare.com/",
       "history": [
+        {
+          "time": "2026-12-31T23:46:50.844Z",
+          "status": "operational",
+          "latency": 159
+        },
         {
           "time": "2026-12-31T18:22:04.345Z",
           "status": "operational",
@@ -5035,16 +5040,11 @@
           "time": "2026-11-01T23:52:23.580Z",
           "status": "operational",
           "latency": 189
-        },
-        {
-          "time": "2026-11-01T20:39:09.557Z",
-          "status": "operational",
-          "latency": 185
         }
       ],
       "currentStatus": "operational",
-      "lastLatency": 119
+      "lastLatency": 159
     }
   ],
-  "lastUpdated": "2027/1/1 3:22:04"
+  "lastUpdated": "2027/1/1 8:46:50"
 }
